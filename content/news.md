@@ -15,7 +15,9 @@
 * [Yuchen Jin](../bios/yuchen-aboutme/), [Ruthe Foushee](https://ruthefoushee.com/), [Kennedy Casey](https://kennedycasey.github.io/), and [Marisa Casillas](../bios/marisa-aboutme/)'s [Developmental change in acquiring overhearable words from naturalistic contexts](https://doi.org/10.1093/chidev/aacag127) was published in _Child Development_.
 
 ### August 2026
-* [Marisa Casillas](../bios/marisa-aboutme/) gave a lecture on _Getting started in quantitative developmental language research_ to attendees of the [2026 Truly Global /L+/ Summer/Winter School on Language Acquisition](https://www.lplusschool.org/)
+* [Marisa Casillas](../bios/marisa-aboutme/) gave a lecture on _Getting started in quantitative developmental language research_ to attendees of the [2026 Truly Global /L+/ Summer/Winter School on Language Acquisition](https://www.lplusschool.org/).
+* [Subin Kim](https://subinkim00.github.io) presented her summer fieldwork findings at Chosun University’s [HK 3.0 Workshop (Language, Cognition, and Society: A Data-Driven Lifespan Perspective)](https://sites.google.com/view/hk30workshop2026/home) (Who’s Older, Who’s Closer? Register-Based Social Inferences in Korean-Learning 3-to-5-Year-Old Children).
+* [Camille Osumah](https://camille-osumah.notion.site) visited the Caribbean Heritage Museum to speak with the museum curator about her project on Language Ideologies on Jamaican Patwa and learned about Connecticut’s Jamaican immigration history and population.
 
 ### July 2026
 * [Subin Kim](https://subinkim00.github.io) gave a poster presentation at the [Annual Meeting of the Cognitive Science Society 2026](https://cognitivesciencesociety.org/cogsci-2026/) (Spotlight and handover: Register socialization in Korean child-directed speech).
