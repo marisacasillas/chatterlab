@@ -5,7 +5,9 @@
 * [Yuchen Jin](../bios/yuchen-aboutme/) gave a poster presentation at the [51st Annual Boston University Conference on Language Development (BUCLD 51)](https://www.bu.edu/bucld/) (Beyond semantic complexity: How sociocultural experience shapes kinship term acquisition).
 
 ### October 2026
-* [Subin Kim](https://subinkim00.github.io) gave a talk at the [Many Paths to Language (MPaL) 2026](https://www.mpi.nl/events/many-paths-language-mpal-2026) (Spotlight and handover: Register socialization in Korean child-directed speech).
+* There were several Chatter Lab projects presented at the [Many Paths to Language (MPaL) 2026](https://www.mpi.nl/events/many-paths-language-mpal-2026):
+	* [Subin Kim](https://subinkim00.github.io) gave a talk (Spotlight and handover: Register socialization in Korean child-directed speech).
+	* [Yuchen Jin](../bios/yuchen-aboutme/) gave a talk (Cultural scripting of word learning: the case of kinterm acquisition).
 * Chatter Lab participated in the [University of Chicago's 5th Annual South Side Science Festival](https://southsidescience.event.uchicago.edu) and presented language sciences demonstrations.
 
 ### September 2026
